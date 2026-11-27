@@ -17,7 +17,7 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-class MainActivity : android.app.Activity() {
+class MainActivity : androidx.activity.ComponentActivity() {
     data class Entry(val type: String, val amount: Double, val description: String, val date: String)
     data class Customer(val id: Long, var name: String, var phone: String, var photo: String = "", val entries: MutableList<Entry> = mutableListOf())
     private val customers = mutableListOf<Customer>()
